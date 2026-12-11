@@ -47,6 +47,7 @@
 (require 'cl-lib)
 (require 'browse-url)
 (require 'open-web)
+(require 'eval-server)
 
 (defvar imdb-db nil)
 (defvar imdb-db-directory (expand-file-name "imdb" user-emacs-directory))
